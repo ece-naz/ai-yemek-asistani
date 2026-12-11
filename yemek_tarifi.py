@@ -1314,4 +1314,7 @@ with gr.Blocks(title="🌿 Fit & Organik AI Yemek Asistanı") as demo:
 # ----------------- ÇALIŞTIRMA -----------------
 if __name__ == "__main__":
     print("🌿 Fit & Organik AI Yemek Asistanı başlatılıyor...", flush=True)
-    demo.launch(share=True, inbrowser=True, theme=ORGANIC_THEME, css=CUSTOM_CSS)
+    if os.getenv("SPACE_ID"):
+        demo.launch(theme=ORGANIC_THEME, css=CUSTOM_CSS)
+    else:
+        demo.launch(share=True, inbrowser=True, theme=ORGANIC_THEME, css=CUSTOM_CSS)

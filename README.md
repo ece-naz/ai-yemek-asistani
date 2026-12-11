@@ -2,6 +2,14 @@
 
 Google Gemini (`gemini-2.5-flash`) ve Gradio ile geliştirilmiş, mobil uyumlu ve kişiselleştirilmiş yapay zeka yemek asistanı.
 
+## 📸 Uygulama Ön Gösterimi
+
+### 👋 Kişisel Karşılama & Profil Ekranı
+![Karşılama Ekranı](screenshots/giris_ekrani.png)
+
+### 🍳 Tarif Oluşturucu ve Özellikler
+![Ana Ekran](screenshots/ana_ekran.png)
+
 ## ✨ Özellikler
 - **👋 Kişisel Karşılama & Profil:** İsim, yaş, boy, kilo, cinsiyet, aktivite düzeyi ve hedefe göre otomatik **VKİ (BMI)** ve **günlük kalori hedefi** hesaplama.
 - **🍳 Kişiselleştirilmiş Tarif Oluşturucu:** Yazılı malzeme ve/veya malzeme fotoğrafıyla kişi sayısı, süre, diyet, öğün, mutfak türü ve alerjen filtrelerine göre besin değerli tarif üretme.
@@ -26,5 +34,5 @@ Google Gemini (`gemini-2.5-flash`) ve Gradio ile geliştirilmiş, mobil uyumlu v
 
 3. Uygulamayı başlatın:
    ```bash
-   python yemek_tarifi.py
+   python app.py
    ```
