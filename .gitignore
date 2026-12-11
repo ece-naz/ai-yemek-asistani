@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+veriler/son_tarif.md
+veriler/haftalik_plan.md
+veriler/favori_*.md
